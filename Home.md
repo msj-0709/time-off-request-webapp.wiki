@@ -6,7 +6,6 @@
 
 [![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://script.google.com/)
 [![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)](https://sheets.google.com/)
-[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](../blob/main/LICENSE)
 
 [📖 빠른 시작](#-빠른-시작) • 
 [💾 설치하기](./설치-가이드) • 
@@ -97,11 +96,6 @@ Google Sheets 생성 → Apps Script 연결 → 폼 설정 → 배포
 
 ---
 
-## 🎬 데모 영상
-
-> 📹 곧 추가 예정입니다!
-
----
 
 ## 📊 시스템 구조
 ```
